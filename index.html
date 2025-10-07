@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fullstack Roadmap MAXIMIZADO</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Mini Dashboard topo -->
+  <header id="dashboard">
+    <h1>Roadmap Fullstack - Feito por <a href="https://github.com/jorgedev1122" target="_blank">Jorge</a> </h1>
+    <div class="progress-mini">
+      <span>Progresso: <span id="progress-percent">0%</span></span>
+      <div class="progress-bar-mini"><div id="progress-mini-bar"></div></div>
+      <span>Fases concluídas: <span id="completed-count">0</span>/<span id="total-count">9</span></span>
+    </div>
+    <!-- Filtro de categorias -->
+    <div class="filtro-categorias">
+      <button data-filtro="all" class="active">Todas</button>
+      <button data-filtro="frontend">Front-End</button>
+      <button data-filtro="backend">Back-End</button>
+      <button data-filtro="mobile">Mobile</button>
+      <button data-filtro="ia">IA</button>
+    </div>
+  </header>
+
+  <!-- Barra de progresso lateral -->
+  <div id="progress-container">
+    <div id="progress-bar"></div>
+  </div>
+
+  <section class="roadmap">
+    <div class="meta">🎯 META: FULLSTACK INTERNACIONAL</div>
+
+  <!-- FASES FRONTEND -->
+<div class="fase" data-fase="HTML" data-categoria="frontend" data-color="#38bdf8" data-duracao="2 meses" data-objetivo="Aprender estrutura de páginas web" data-conteudos="HTML básico, semântico, formulários" data-projetos="Landing Page, Portfólio simples" data-skills="HTML5, Semântica, Forms"
+data-info="HTML é a linguagem de marcação usada para estruturar conteúdo na web. Permite criar títulos, parágrafos, listas, links, formulários e muito mais.
+✅ Vantagens: fácil de aprender, essencial para web, compatível com todos navegadores.
+❌ Desvantagens: apenas estrutura, precisa de CSS/JS para estilo e interatividade.
+💼 Mercado: conhecimento básico obrigatório para web developers.">
+  <i class="fas fa-code"></i><span>HTML</span><div class="bolinha"></div>
+</div>
+<div class="line"></div>
+
+<div class="fase" data-fase="CSS" data-categoria="frontend" data-color="#f472b6" data-duracao="2 meses" data-objetivo="Estilizar páginas web modernas" data-conteudos="Flexbox, Grid, Animações, Responsividade" data-projetos="Landing Page Responsiva, Clone site" data-skills="CSS3, Flexbox, Grid, Animations"
+data-info="CSS é a linguagem de estilos usada para definir o layout, cores, fontes, responsividade e animações em páginas web.
+✅ Vantagens: permite design completo e responsivo, integração total com HTML.
+❌ Desvantagens: complexidade em layouts grandes, necessidade de boas práticas para manutenção.
+💼 Mercado: essencial para web developers, front-end e UI/UX designers.">
+  <i class="fas fa-paint-brush"></i><span>CSS</span><div class="bolinha"></div>
+</div>
+<div class="line"></div>
+
+<div class="fase" data-fase="JavaScript" data-categoria="frontend" data-color="#facc15" data-duracao="3 meses" data-objetivo="Dominar interatividade e lógica" data-conteudos="DOM, Eventos, Funções, ES6+" data-projetos="Calculadora, Jogo da Velha, To-do List" data-skills="JS ES6+, DOM, Eventos, Lógica"
+data-info="JavaScript é a linguagem de programação usada para interatividade em páginas web. Permite manipular o DOM, criar eventos, animações e lógica de aplicações.
+✅ Vantagens: popular, ampla comunidade, usado em front e backend (Node.js).
+❌ Desvantagens: código pode ficar confuso sem organização, diferenças entre browsers.
+💼 Mercado: essencial para front-end developers, fullstack e frameworks modernos (React, Vue, Angular).">
+  <i class="fab fa-js"></i><span>JavaScript</span><div class="bolinha"></div>
+</div>
+<div class="line"></div>
+
+<!-- BACK-END -->
+<div class="fase-section">-- BACK-END --</div>
+
+<div class="fase" data-fase="Python" data-categoria="backend" data-color="#34d399" data-duracao="3 meses" data-objetivo="Aprender scripts e lógica backend" data-conteudos="Python básico, Funções, Bibliotecas" data-projetos="Bot simples, API básica" data-skills="Python, Scripts, Lógica"
+data-info="Python é uma linguagem de programação de alto nível, conhecida por sua simplicidade e legibilidade. Usada para backend, automação, ciência de dados e IA.
+✅ Vantagens: sintaxe clara, enorme comunidade, muitas bibliotecas.
+❌ Desvantagens: mais lenta que linguagens compiladas, não ideal para apps mobile nativos.
+💼 Mercado: muito requisitada em backend, ciência de dados, machine learning e automação.">
+  <i class="fab fa-python"></i><span>Python</span><div class="bolinha"></div>
+</div>
+<div class="line"></div>
+
+<div class="fase" data-fase="Node.js" data-categoria="backend" data-color="#16a34a" data-duracao="3 meses" data-objetivo="Criar APIs completas" data-conteudos="Express, JWT, Banco de dados SQL" data-projetos="API REST, Sistema de Login" data-skills="Node.js, Express, JWT, SQL"
+data-info="Node.js é um ambiente de execução JavaScript no servidor. Permite criar aplicações backend rápidas e escaláveis.
+✅ Vantagens: alto desempenho, grande ecossistema (npm), integração fácil com frontend.
+❌ Desvantagens: não ideal para tarefas pesadas de CPU, callbacks podem complicar o código.
+💼 Mercado: startups, aplicações web modernas, APIs REST e microservices.">
+  <i class="fab fa-node"></i><span>Node.js</span><div class="bolinha"></div>
+</div>
+<div class="line"></div>
+
+<div class="fase" data-fase="React" data-categoria="frontend" data-color="#60a5fa" data-duracao="4 meses" data-objetivo="Criar interfaces modernas" data-conteudos="Componentes, Hooks, Next.js" data-projetos="Clone Netflix, Dashboard tarefas" data-skills="React, Hooks, Next.js, Componentização"
+data-info="React é uma biblioteca JavaScript para criar interfaces de usuário. Baseia-se em componentes reutilizáveis e estado (state).
+✅ Vantagens: componentização, comunidade enorme, ecossistema rico.
+❌ Desvantagens: apenas UI, precisa de bibliotecas adicionais para backend.
+💼 Mercado: muito requisitado para front-end, SPAs e dashboards.">
+  <i class="fab fa-react"></i><span>React</span><div class="bolinha"></div>
+</div>
+<div class="line"></div>
+
+<!-- MOBILE & DESIGN -->
+<div class="fase-section">-- MOBILE & DESIGN --</div>
+
+<div class="fase" data-fase="React Native" data-categoria="mobile" data-color="#f87171" data-duracao="3 meses" data-objetivo="Apps mobile cross-platform" data-conteudos="React Native básico, Expo" data-projetos="App de tarefas" data-skills="React Native, Expo"
+data-info="React Native permite criar apps nativos para iOS e Android usando JavaScript e React. Compartilha grande parte do código entre plataformas.
+✅ Vantagens: cross-platform, reutilização de código, comunidade ativa.
+❌ Desvantagens: performance menor que apps totalmente nativos em casos complexos.
+💼 Mercado: startups e empresas que precisam de apps rápidos para múltiplas plataformas.">
+  <i class="fas fa-mobile-alt"></i><span>React Native</span><div class="bolinha"></div>
+</div>
+<div class="line"></div>
+
+<div class="fase" data-fase="Figma" data-categoria="mobile" data-color="#f472b6" data-duracao="2 meses" data-objetivo="Design de interfaces e prototipagem" data-conteudos="Wireframe, Prototipagem, UI/UX" data-projetos="Design de app, Portfólio" data-skills="Figma, Prototipagem, UI/UX"
+data-info="Figma é uma ferramenta de design de interfaces e prototipagem colaborativa baseada na web.
+✅ Vantagens: colaboração em tempo real, plugins, multiplataforma.
+❌ Desvantagens: depende de internet, versão gratuita limitada.
+💼 Mercado: essencial para UI/UX designers, startups e times de produto.">
+  <i class="fas fa-vector-square"></i><span>Figma / Design</span><div class="bolinha"></div>
+</div>
+<div class="line"></div>
+
+<!-- IA & AUTOMATION -->
+<div class="fase-section">-- IA & AUTOMATION --</div>
+
+<div class="fase" data-fase="Machine Learning" data-categoria="ia" data-color="#fbbf24" data-duracao="4 meses" data-objetivo="Aprender IA e ML" data-conteudos="Python ML, API IA, Modelos Recomendação" data-projetos="Bot automático, API com IA" data-skills="ML, IA, Python, APIs"
+data-info="Machine Learning é uma área da inteligência artificial que permite que computadores aprendam padrões a partir de dados.
+✅ Vantagens: automatiza decisões, gera insights, aplicada em várias áreas.
+❌ Desvantagens: exige dados de qualidade, computação pesada, curva de aprendizado inicial.
+💼 Mercado: muito requisitada em empresas, fintechs, healthtechs, marketing, automação e startups de IA.">
+  <i class="fas fa-robot"></i><span>Machine Learning / IA</span><div class="bolinha"></div>
+</div>
+
+<!-- Pop-up informativo -->
+<div id="popup-info" class="popup">
+  <div class="popup-content">
+    <span id="close-popup-info">&times;</span>
+    <h2 id="info-title"></h2>
+    <p id="info-description"></p>
+    <p id="info-vantagens"></p>
+    <p id="info-desvantagens"></p>
+    <p id="info-mercado"></p>
+  </div>
+</div>
+
+
+ <script src="script.js" defer></script>
+</body>
+</html>
+
+
+
