@@ -1,146 +1,153 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Fullstack Roadmap MAXIMIZADO</title>
-  <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Roadmap Fullstack — Rocketseat Focus</title>
+
+  <!-- Font Awesome (ícones) -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <div class="container">
 
-  <!-- Mini Dashboard topo -->
-  <header id="dashboard">
-    <h1>Roadmap Fullstack - Feito por <a href="https://github.com/jorgedev1122" target="_blank">Jorge</a> </h1>
-    <div class="progress-mini">
-      <span>Progresso: <span id="progress-percent">0%</span></span>
-      <div class="progress-bar-mini"><div id="progress-mini-bar"></div></div>
-      <span>Fases concluídas: <span id="completed-count">0</span>/<span id="total-count">9</span></span>
-    </div>
-    <!-- Filtro de categorias -->
-    <div class="filtro-categorias">
-      <button data-filtro="all" class="active">Todas</button>
-      <button data-filtro="frontend">Front-End</button>
-      <button data-filtro="backend">Back-End</button>
-      <button data-filtro="mobile">Mobile</button>
-      <button data-filtro="ia">IA</button>
-    </div>
-  </header>
+    <!-- Header -->
+    <header class="header">
+      <div class="brand">
+        <div class="logo">RS</div>
+        <div class="title">
+          <h1>Roadmap Fullstack — Foco Rocketseat</h1>
+          <p>Guia interativo organizado por front / back / fullstack — com dicas de estudos e progressos.</p>
+        </div>
+      </div>
 
-  <!-- Barra de progresso lateral -->
-  <div id="progress-container">
-    <div id="progress-bar"></div>
+      <div class="mini-prog">
+        <div class="prog-wrap">
+          <div class="prog"><i id="miniProgBar"></i></div>
+        </div>
+        <div class="prog-meta"><span id="percentText">0%</span> • <span id="doneText">0</span>/<span id="totalText">0</span> concluídos</div>
+      </div>
+
+      <div class="actions">
+        <button class="filter active" data-filter="all">Todas</button>
+        <button class="filter" data-filter="frontend">Front-end</button>
+        <button class="filter" data-filter="backend">Back-end</button>
+        <button class="filter" data-filter="fullstack">Fullstack</button>
+      </div>
+    </header>
+
+    <main class="grid">
+      <!-- LEFT: roadmap / tech list -->
+      <section class="panel" aria-label="Roadmap">
+        <div class="meta">🎯 META: Tornar-se Fullstack</div>
+
+        <div class="tabs" role="tablist">
+          <button class="tab active" data-tab="frontend">Front-end</button>
+          <button class="tab" data-tab="backend">Back-end</button>
+          <button class="tab" data-tab="fullstack">Fullstack</button>
+          <button class="tab" data-tab="iniciante">Iniciantes</button>
+        </div>
+
+        <div id="techContainer" class="tech-list">
+          <!-- tech cards serão inseridos por JS -->
+        </div>
+
+        <hr style="margin:18px 0;border:none;border-top:1px solid var(--glass-2-border)">
+
+        <div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center;justify-content:space-between">
+          <div style="display:flex;gap:10px;align-items:center">
+            <div style="width:10px;height:10px;background:var(--accent2);border-radius:50%;box-shadow:0 6px 18px rgba(96,165,250,0.08)"></div>
+            <div style="color:var(--muted)">Rocketseat — formações e projetos</div>
+          </div>
+          <div style="color:var(--muted);font-size:0.9rem">Atualizado com referências oficiais</div>
+        </div>
+
+      </section>
+
+      <!-- RIGHT: aside with beginner, tips and rocketseat -->
+      <aside class="side">
+        <div class="card">
+          <div class="h">🚀 Sobre a Rocketseat</div>
+          <div class="note">
+            A Rocketseat One reúne +20 formações (React, Full-Stack, Node.js, React Native, Python, IA, DevOps e outras) e oferece +100 projetos para portfólio — concentrando desde conteúdos para iniciantes até formações avançadas. <br><a href="https://www.rocketseat.com.br/assinatura" target="_blank" style="color:var(--accent1);text-decoration:none">Ver oferta / formações</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="h">🧭 Iniciantes — o essencial</div>
+          <div class="note">
+            <div class="beginner-list" id="beginnerList"></div>
+            <small style="display:block;margin-top:8px;color:var(--muted)">Guia inspirado no roadmap.sh (Fullstack) para checkpoints e projetos práticos.</small>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="h">💡 Métodos de estudo & carreira</div>
+          <ul class="tips" style="padding-left:16px;margin:0">
+            <li>📚 Estude com projetos: sempre tenha 1 projeto real por tecnologia.</li>
+            <li>⏱️ Técnica Pomodoro + revisão semanal (pratique 30% teoria / 70% hands-on).</li>
+            <li>🤝 Entre em comunidades (Rocketseat, Discords, GitHub) e contribua com issues & PRs.</li>
+            <li>📄 Monte um README de projeto + deploy (Vercel/Netlify/Heroku) — isso abre portas.</li>
+            <li>💼 Tração: crie um portfólio com 6 projetos bem documentados.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <div class="h">🔗 Links úteis</div>
+          <div style="display:flex;gap:8px;flex-direction:column">
+            <a href="https://www.rocketseat.com.br/assinatura" target="_blank" style="color:var(--accent1)">Rocketseat — Assinatura / Formações</a>
+            <a href="https://www.rocketseat.com.br/formacao/fullstack" target="_blank" style="color:var(--accent1)">Formação Full-Stack (Rocketseat)</a>
+            <a href="https://roadmap.sh/full-stack" target="_blank" style="color:var(--accent1)">Roadmap Full-Stack (roadmap.sh)</a>
+          </div>
+        </div>
+      </aside>
+    </main>
+
+    <footer>
+      <div>Feito com ❤️ por você — versão interativa do Roadmap + foco Rocketseat.</div>
+      <div style="margin-top:8px;color:var(--muted)">Referências: Rocketseat (página de assinatura & formações) e roadmap.sh.</div>
+    </footer>
   </div>
 
-  <section class="roadmap">
-    <div class="meta">🎯 META: FULLSTACK INTERNACIONAL</div>
+  <!-- Modal -->
+  <div id="modal" class="modal" role="dialog" aria-hidden="true">
+    <div class="modal-box">
+      <div class="modal-head">
+        <div class="micon"><i id="modalIcon" class="fa-solid fa-code" style="color:#012340"></i></div>
+        <div>
+          <h2 id="modalTitle">Título</h2>
+          <div style="font-size:0.9rem;color:var(--muted)" id="modalMeta">Duração • Objetivo</div>
+        </div>
+        <div style="margin-left:auto"><button class="btn ghost" id="modalClose"><i class="fa-solid fa-xmark"></i></button></div>
+      </div>
+      <div class="modal-body" id="modalBody">
+        <p id="modalDesc"></p>
+        <p id="modalVant" style="color:var(--success)"></p>
+        <p id="modalDesv" style="color:var(--danger)"></p>
+        <p id="modalMarket" style="color:var(--muted)"></p>
 
-  <!-- FASES FRONTEND -->
-<div class="fase" data-fase="HTML" data-categoria="frontend" data-color="#38bdf8" data-duracao="2 meses" data-objetivo="Aprender estrutura de páginas web" data-conteudos="HTML básico, semântico, formulários" data-projetos="Landing Page, Portfólio simples" data-skills="HTML5, Semântica, Forms"
-data-info="HTML é a linguagem de marcação usada para estruturar conteúdo na web. Permite criar títulos, parágrafos, listas, links, formulários e muito mais.
-✅ Vantagens: fácil de aprender, essencial para web, compatível com todos navegadores.
-❌ Desvantagens: apenas estrutura, precisa de CSS/JS para estilo e interatividade.
-💼 Mercado: conhecimento básico obrigatório para web developers.">
-  <i class="fas fa-code"></i><span>HTML</span><div class="bolinha"></div>
-</div>
-<div class="line"></div>
+        <div style="margin-top:10px">
+          <strong>Projetos sugeridos:</strong>
+          <ul id="modalProjects" style="color:var(--muted)"></ul>
+        </div>
+      </div>
 
-<div class="fase" data-fase="CSS" data-categoria="frontend" data-color="#f472b6" data-duracao="2 meses" data-objetivo="Estilizar páginas web modernas" data-conteudos="Flexbox, Grid, Animações, Responsividade" data-projetos="Landing Page Responsiva, Clone site" data-skills="CSS3, Flexbox, Grid, Animations"
-data-info="CSS é a linguagem de estilos usada para definir o layout, cores, fontes, responsividade e animações em páginas web.
-✅ Vantagens: permite design completo e responsivo, integração total com HTML.
-❌ Desvantagens: complexidade em layouts grandes, necessidade de boas práticas para manutenção.
-💼 Mercado: essencial para web developers, front-end e UI/UX designers.">
-  <i class="fas fa-paint-brush"></i><span>CSS</span><div class="bolinha"></div>
-</div>
-<div class="line"></div>
-
-<div class="fase" data-fase="JavaScript" data-categoria="frontend" data-color="#facc15" data-duracao="3 meses" data-objetivo="Dominar interatividade e lógica" data-conteudos="DOM, Eventos, Funções, ES6+" data-projetos="Calculadora, Jogo da Velha, To-do List" data-skills="JS ES6+, DOM, Eventos, Lógica"
-data-info="JavaScript é a linguagem de programação usada para interatividade em páginas web. Permite manipular o DOM, criar eventos, animações e lógica de aplicações.
-✅ Vantagens: popular, ampla comunidade, usado em front e backend (Node.js).
-❌ Desvantagens: código pode ficar confuso sem organização, diferenças entre browsers.
-💼 Mercado: essencial para front-end developers, fullstack e frameworks modernos (React, Vue, Angular).">
-  <i class="fab fa-js"></i><span>JavaScript</span><div class="bolinha"></div>
-</div>
-<div class="line"></div>
-
-<!-- BACK-END -->
-<div class="fase-section">-- BACK-END --</div>
-
-<div class="fase" data-fase="Python" data-categoria="backend" data-color="#34d399" data-duracao="3 meses" data-objetivo="Aprender scripts e lógica backend" data-conteudos="Python básico, Funções, Bibliotecas" data-projetos="Bot simples, API básica" data-skills="Python, Scripts, Lógica"
-data-info="Python é uma linguagem de programação de alto nível, conhecida por sua simplicidade e legibilidade. Usada para backend, automação, ciência de dados e IA.
-✅ Vantagens: sintaxe clara, enorme comunidade, muitas bibliotecas.
-❌ Desvantagens: mais lenta que linguagens compiladas, não ideal para apps mobile nativos.
-💼 Mercado: muito requisitada em backend, ciência de dados, machine learning e automação.">
-  <i class="fab fa-python"></i><span>Python</span><div class="bolinha"></div>
-</div>
-<div class="line"></div>
-
-<div class="fase" data-fase="Node.js" data-categoria="backend" data-color="#16a34a" data-duracao="3 meses" data-objetivo="Criar APIs completas" data-conteudos="Express, JWT, Banco de dados SQL" data-projetos="API REST, Sistema de Login" data-skills="Node.js, Express, JWT, SQL"
-data-info="Node.js é um ambiente de execução JavaScript no servidor. Permite criar aplicações backend rápidas e escaláveis.
-✅ Vantagens: alto desempenho, grande ecossistema (npm), integração fácil com frontend.
-❌ Desvantagens: não ideal para tarefas pesadas de CPU, callbacks podem complicar o código.
-💼 Mercado: startups, aplicações web modernas, APIs REST e microservices.">
-  <i class="fab fa-node"></i><span>Node.js</span><div class="bolinha"></div>
-</div>
-<div class="line"></div>
-
-<div class="fase" data-fase="React" data-categoria="frontend" data-color="#60a5fa" data-duracao="4 meses" data-objetivo="Criar interfaces modernas" data-conteudos="Componentes, Hooks, Next.js" data-projetos="Clone Netflix, Dashboard tarefas" data-skills="React, Hooks, Next.js, Componentização"
-data-info="React é uma biblioteca JavaScript para criar interfaces de usuário. Baseia-se em componentes reutilizáveis e estado (state).
-✅ Vantagens: componentização, comunidade enorme, ecossistema rico.
-❌ Desvantagens: apenas UI, precisa de bibliotecas adicionais para backend.
-💼 Mercado: muito requisitado para front-end, SPAs e dashboards.">
-  <i class="fab fa-react"></i><span>React</span><div class="bolinha"></div>
-</div>
-<div class="line"></div>
-
-<!-- MOBILE & DESIGN -->
-<div class="fase-section">-- MOBILE & DESIGN --</div>
-
-<div class="fase" data-fase="React Native" data-categoria="mobile" data-color="#f87171" data-duracao="3 meses" data-objetivo="Apps mobile cross-platform" data-conteudos="React Native básico, Expo" data-projetos="App de tarefas" data-skills="React Native, Expo"
-data-info="React Native permite criar apps nativos para iOS e Android usando JavaScript e React. Compartilha grande parte do código entre plataformas.
-✅ Vantagens: cross-platform, reutilização de código, comunidade ativa.
-❌ Desvantagens: performance menor que apps totalmente nativos em casos complexos.
-💼 Mercado: startups e empresas que precisam de apps rápidos para múltiplas plataformas.">
-  <i class="fas fa-mobile-alt"></i><span>React Native</span><div class="bolinha"></div>
-</div>
-<div class="line"></div>
-
-<div class="fase" data-fase="Figma" data-categoria="mobile" data-color="#f472b6" data-duracao="2 meses" data-objetivo="Design de interfaces e prototipagem" data-conteudos="Wireframe, Prototipagem, UI/UX" data-projetos="Design de app, Portfólio" data-skills="Figma, Prototipagem, UI/UX"
-data-info="Figma é uma ferramenta de design de interfaces e prototipagem colaborativa baseada na web.
-✅ Vantagens: colaboração em tempo real, plugins, multiplataforma.
-❌ Desvantagens: depende de internet, versão gratuita limitada.
-💼 Mercado: essencial para UI/UX designers, startups e times de produto.">
-  <i class="fas fa-vector-square"></i><span>Figma / Design</span><div class="bolinha"></div>
-</div>
-<div class="line"></div>
-
-<!-- IA & AUTOMATION -->
-<div class="fase-section">-- IA & AUTOMATION --</div>
-
-<div class="fase" data-fase="Machine Learning" data-categoria="ia" data-color="#fbbf24" data-duracao="4 meses" data-objetivo="Aprender IA e ML" data-conteudos="Python ML, API IA, Modelos Recomendação" data-projetos="Bot automático, API com IA" data-skills="ML, IA, Python, APIs"
-data-info="Machine Learning é uma área da inteligência artificial que permite que computadores aprendam padrões a partir de dados.
-✅ Vantagens: automatiza decisões, gera insights, aplicada em várias áreas.
-❌ Desvantagens: exige dados de qualidade, computação pesada, curva de aprendizado inicial.
-💼 Mercado: muito requisitada em empresas, fintechs, healthtechs, marketing, automação e startups de IA.">
-  <i class="fas fa-robot"></i><span>Machine Learning / IA</span><div class="bolinha"></div>
-</div>
-
-<!-- Pop-up informativo -->
-<div id="popup-info" class="popup">
-  <div class="popup-content">
-    <span id="close-popup-info">&times;</span>
-    <h2 id="info-title"></h2>
-    <p id="info-description"></p>
-    <p id="info-vantagens"></p>
-    <p id="info-desvantagens"></p>
-    <p id="info-mercado"></p>
+      <div class="modal-footer">
+        <button class="btn ghost" id="markDoneBtn"><i class="fa-regular fa-circle-check"></i> Marcar concluído</button>
+        <a id="rsLink" class="btn primary" href="#" target="_blank">Ver formação Rocketseat</a>
+      </div>
+    </div>
   </div>
-</div>
 
-
- <script src="script.js" defer></script>
+  <!-- JS -->
+  <script src="script.js" defer></script>
 </body>
 </html>
+
+
 
 
 
