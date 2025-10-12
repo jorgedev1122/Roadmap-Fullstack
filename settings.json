@@ -1,0 +1,151 @@
+{
+  // =====================
+  // EDITOR / UI
+  // =====================
+  "editor.wordWrap": "on",
+  "editor.fontSize": 18,
+  "editor.lineHeight": 30,
+  "editor.tabSize": 2,
+  "editor.detectIndentation": false,
+  "editor.insertSpaces": true,
+  "editor.minimap.enabled": false,
+  "editor.renderWhitespace": "boundary",
+  "editor.cursorBlinking": "smooth",
+  "editor.formatOnSave": true,
+  "editor.formatOnPaste": true,
+  "editor.formatOnType": true,
+  "editor.gotoLocation.multiple": "peek",
+  "editor.renderControlCharacters": false,
+  "editor.bracketPairColorization.enabled": true,
+  "editor.guides.bracketPairs": true,
+  "editor.guides.highlightActiveBracketPair": true,
+  "editor.suggest.snippetsPreventQuickSuggestions": false,
+  "editor.suggestSelection": "first",
+  "editor.quickSuggestions": { "other": true, "comments": false, "strings": true },
+  "editor.codeActionsOnSave": {
+    "source.organizeImports": true,
+    "source.fixAll.eslint": true
+  },
+
+  // Word / line wrapping per language
+  "[html]": { "editor.wordWrap": "on" },
+  "[css]": { "editor.wordWrap": "on" },
+  "[javascript]": { "editor.defaultFormatter": "esbenp.prettier-vscode" },
+  "[typescript]": { "editor.defaultFormatter": "esbenp.prettier-vscode" },
+
+  // =====================
+  // WORKBENCH / THEME
+  // =====================
+  "workbench.editor.enablePreview": false,
+  "workbench.editor.enablePreviewFromQuickOpen": false,
+  "workbench.startupEditor": "newUntitledFile",
+  "workbench.iconTheme": "material-icon-theme",
+  "workbench.colorTheme": "Omni",
+  "workbench.activityBar.visible": true,
+  "workbench.statusBar.visible": true,
+  "workbench.sideBar.location": "left",
+  "breadcrumbs.enabled": true,
+
+  // =====================
+  // FILES / EXPLORER
+  // =====================
+  "files.autoSave": "off",
+  "files.trimTrailingWhitespace": true,
+  "files.insertFinalNewline": true,
+  "files.exclude": {
+    "**/.git": true,
+    "**/.DS_Store": true,
+    "**/node_modules": true,
+    "**/dist": true,
+    "**/.turbo": true
+  },
+  "explorer.compactFolders": false,
+  "explorer.confirmDelete": false,
+
+  // =====================
+  // SEARCH
+  // =====================
+  "search.exclude": {
+    "**/node_modules": true,
+    "**/dist": true,
+    "**/.next": true
+  },
+
+  // =====================
+  // TERMINAL
+  // =====================
+  "terminal.integrated.fontSize": 16,
+  "terminal.integrated.scrollback": 10000,
+  // cross-platform default profiles (keeps as fallback if user is on Windows/Mac/Linux)
+  "terminal.integrated.profiles.windows": {
+    "Git Bash": { "source": "Git Bash" },
+    "PowerShell": { "source": "PowerShell" }
+  },
+  "terminal.integrated.defaultProfile.windows": "Git Bash",
+  "terminal.integrated.profiles.linux": {
+    "bash": { "path": "/bin/bash" }
+  },
+  "terminal.integrated.defaultProfile.linux": "bash",
+  "terminal.integrated.profiles.osx": {
+    "zsh": { "path": "/bin/zsh" }
+  },
+  "terminal.integrated.defaultProfile.osx": "zsh",
+
+  // =====================
+  // FORMATTER / PRETTIER
+  // =====================
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "prettier.enable": true,
+  "prettier.singleQuote": false,
+  "prettier.tabWidth": 2,
+  "prettier.useTabs": false,
+  "prettier.semi": false,
+  "prettier.trailingComma": "es5",
+  "prettier.printWidth": 100,
+
+  // =====================
+  // ESLINT / LINTING
+  // =====================
+  "eslint.alwaysShowStatus": true,
+  "eslint.format.enable": true,
+  "eslint.packageManager": "npm",
+  "eslint.validate": ["javascript", "javascriptreact", "typescript", "typescriptreact", "vue"],
+  "files.eol": "\n",
+
+  // =====================
+  // GIT
+  // =====================
+  "git.enableSmartCommit": true,
+  "git.autofetch": true,
+  "git.confirmSync": false,
+  "git.allowForcePush": false,
+
+  // =====================
+  // TYPESCRIPT
+  // =====================
+  "typescript.tsdk": "node_modules/typescript/lib",
+  "typescript.enablePromptUseWorkspaceTsdk": true,
+
+  // =====================
+  // EMMET
+  // =====================
+  "emmet.includeLanguages": { "javascript": "javascriptreact", "plaintext": "html" },
+  "emmet.triggerExpansionOnTab": true,
+
+  // =====================
+  // PERFORMANCE / PRIVACY
+  // =====================
+  "telemetry.enableTelemetry": false,
+  "telemetry.enableCrashReporter": false,
+  "extensions.ignoreRecommendations": false,
+
+  // =====================
+  // MISC / QUALITY OF LIFE
+  // =====================
+  "window.zoomLevel": 0,
+  "files.hotExit": "onExitAndWindowClose",
+  "editor.accessibilitySupport": "off",
+  "debug.openDebug": "openOnFirstSessionStart",
+  "workbench.tips.enabled": false,
+  "workbench.enableExperiments": false
+}
